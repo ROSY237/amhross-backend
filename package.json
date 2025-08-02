@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "node": "^24.5.0"
+  },
+  "name": "amhross-backend",
+  "version": "1.0.0",
+  "description": "backend de projet de soutenance",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "AYONG MOBITANG HADASSA ROSY",
+  "license": "ISC"
+}
